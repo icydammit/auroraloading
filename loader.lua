@@ -283,8 +283,3 @@ local function Card(title,value)
     join.BackgroundColor3 = Color3.fromRGB(255,180,0)
     Instance.new("UICorner", join)
 end
-
-Card("Dragon Cannelloni","2.9B/s")
-Card("Dragon Cannelloni","1.5B/s")
-Card("Gold Dragon Cannelloni","312.5M/s")
-Card("Dragon Cannelloni","250M/s")
